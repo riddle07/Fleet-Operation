@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+output/*.db
+logs/*.json
+*.crc
+_SUCCESS
+spark-warehouse/
+derby.log
+metastore_db/
